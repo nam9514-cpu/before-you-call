@@ -1,0 +1,39 @@
+:root{--paper:#f6f1e4;--ink:#17140f;--red:#d63a12;--rule:3px solid var(--ink)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+header,main,footer{max-width:36rem;margin:0 auto;padding:0 20px}
+header{padding-top:14px;padding-bottom:10px;border-bottom:var(--rule)}
+header a{font-family:"Black Han Sans",sans-serif;font-size:1.25rem;text-decoration:none}
+a{color:inherit;text-underline-offset:3px}
+h1,h2,.won,.pick a{font-family:"Black Han Sans","Apple SD Gothic Neo",sans-serif;font-weight:400;line-height:1.2}
+h1{font-size:2.7rem;margin:28px 0 12px}
+h1.small{font-size:1.7rem}
+h2{font-size:1.45rem;margin:38px 0 12px}
+h2 span{display:inline-block;min-width:1.5em;text-align:center;background:var(--ink);color:var(--paper);margin-right:6px}
+ul,ol{padding:0;margin:0;list-style:none}
+.lead{margin:22px 0 0}
+.pick li{border-bottom:var(--rule)}
+.pick a{display:flex;justify-content:space-between;align-items:center;padding:17px 2px;font-size:1.75rem;text-decoration:none}
+.pick a::after{content:"→"}
+.pick a:active,.pick a:hover{background:var(--ink);color:var(--paper)}
+.fact b{color:var(--red)}
+.free{counter-reset:none}
+.free li{padding:12px 0;border-bottom:1px solid var(--ink)}
+.say{font-size:1.2rem;border:var(--rule);padding:16px;margin:0 0 10px;background:#fffdf6}
+button{font:inherit;font-weight:700;background:var(--ink);color:var(--paper);border:0;padding:12px 18px;min-height:48px;cursor:pointer}
+form label{display:block;margin-bottom:6px}
+input{font:inherit;font-size:2rem;width:6.5rem;border:0;border-bottom:var(--rule);background:transparent;color:inherit;text-align:right}
+form span{margin:0 14px 0 6px}
+#verdict p{border-left:8px solid var(--red);padding:2px 0 2px 12px}
+.quotes li{border-top:var(--rule);padding:14px 0}
+.won{font-size:2.2rem;margin:0;color:var(--red)}
+.what{margin:2px 0 8px;font-weight:700}
+blockquote{margin:0 0 6px}
+blockquote::before{content:"“"}blockquote::after{content:"”"}
+.who,.tags,footer{font-size:.85rem}
+.answers li{border-top:var(--rule);padding-bottom:6px}
+.answers h2{margin:14px 0 0;font-size:1.2rem}
+.tags{margin:0;font-weight:700}
+nav{margin-top:30px}nav li{padding:8px 0}
+footer{margin-top:48px;padding-top:12px;padding-bottom:40px;border-top:var(--rule)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
